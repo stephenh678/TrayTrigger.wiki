@@ -65,6 +65,11 @@
 <summary><b>Game Scripts</b></summary>
 
 - [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)
+- [Script: Companion Apps](Script-Companion-Apps)
+- [Script: OBS Replay Buffer](Script-OBS-Replay-Buffer)
+- [Script: Quiet Mode](Script-Quiet-Mode)
+- [Script: Save Backup](Script-Save-Backup)
+- [Script: Wallpaper Engine Pause](Script-Wallpaper-Engine-Pause)
 
 </details>
 

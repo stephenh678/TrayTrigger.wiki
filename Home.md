@@ -1,6 +1,6 @@
 # TrayTrigger Wiki
 
-TrayTrigger is a free, open-source Windows game launcher that lives in your system tray, imports your Steam, GOG, EA, Epic, Ubisoft Connect and Xbox libraries, and applies reversible per-game performance tweaks.
+Per-game Windows tuning and launch automation for PC gamers. Performance profiles, your own pre-launch and post-exit scripts, launch arguments, and launchers that close themselves. Everything reverts when the game exits. Steam, GOG, Epic, EA, Ubisoft, Xbox. Lives in your tray.
 
 **[Download the latest release](https://github.com/stephenh678/TrayTrigger/releases/latest)** | [README](https://github.com/stephenh678/TrayTrigger#readme) | [FAQ](https://github.com/stephenh678/TrayTrigger#faq) | [Changelog](https://github.com/stephenh678/TrayTrigger/blob/main/CHANGELOG.md) | [Discussions](https://github.com/stephenh678/TrayTrigger/discussions) | [Report a bug](https://github.com/stephenh678/TrayTrigger/issues/new/choose)
 
@@ -58,6 +58,11 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 ## Game Scripts
 
 - [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)
+- [Script: Companion Apps](Script-Companion-Apps)
+- [Script: OBS Replay Buffer](Script-OBS-Replay-Buffer)
+- [Script: Quiet Mode](Script-Quiet-Mode)
+- [Script: Save Backup](Script-Save-Backup)
+- [Script: Wallpaper Engine Pause](Script-Wallpaper-Engine-Pause)
 
 ## Library & Artwork
 
