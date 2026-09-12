@@ -1,1 +1,80 @@
-Welcome to the TrayTrigger wiki!
+# TrayTrigger Wiki
+
+TrayTrigger is a free, open-source Windows game launcher that lives in your system tray, imports your Steam, GOG, EA, Epic, Ubisoft Connect and Xbox libraries, and applies reversible per-game performance tweaks.
+
+**[Download the latest release](https://github.com/stephenh678/TrayTrigger/releases/latest)** | [README](https://github.com/stephenh678/TrayTrigger#readme) | [FAQ](https://github.com/stephenh678/TrayTrigger#faq) | [Changelog](https://github.com/stephenh678/TrayTrigger/blob/main/CHANGELOG.md) | [Discussions](https://github.com/stephenh678/TrayTrigger/discussions) | [Report a bug](https://github.com/stephenh678/TrayTrigger/issues/new/choose)
+
+This wiki is the reference for every setting, tweak and profile option in the app. Each page is the same text the app shows when you click **Learn more**, so what you read here is exactly what the app does.
+
+## Performance Tweaks
+
+- [How Performance Tweaks work](How-Performance-Tweaks-work)
+- [Auto HDR](Auto-HDR)
+- [Core Isolation / Memory Integrity (HVCI)](Core-Isolation-Memory-Integrity-(HVCI))
+- [Disable Delivery Optimization](Disable-Delivery-Optimization)
+- [Disable Diagnostic Telemetry Sweeps](Disable-Diagnostic-Telemetry-Sweeps)
+- [Disable Fullscreen Optimization Shims](Disable-Fullscreen-Optimization-Shims)
+- [Disable Game Bar Captures and Background Recording](Disable-Game-Bar-Captures-and-Background-Recording)
+- [Disable MMCSS Network Throttling](Disable-MMCSS-Network-Throttling)
+- [Disable Mouse Acceleration](Disable-Mouse-Acceleration)
+- [Disable Multiplane Overlay (MPO)](Disable-Multiplane-Overlay-(MPO))
+- [Disable Nagle's Algorithm](Disable-Nagle's-Algorithm)
+- [Disable Sticky, Filter, and Toggle Keys Shortcuts](Disable-Sticky,-Filter,-and-Toggle-Keys-Shortcuts)
+- [Disable Xbox Game Bar Overlay](Disable-Xbox-Game-Bar-Overlay)
+- [Exclude Drivers from Windows Update](Exclude-Drivers-from-Windows-Update)
+- [Foreground Priority Boost](Foreground-Priority-Boost)
+- [Hardware-Accelerated GPU Scheduling](Hardware-Accelerated-GPU-Scheduling)
+- [Optimizations for Windowed Games](Optimizations-for-Windowed-Games)
+- [System Restore points](System-Restore-points)
+- [System Timer Resolution](System-Timer-Resolution)
+- ["Ultimate Plan - TrayTrigger" Power Plan (always on)](Ultimate-Plan-TrayTrigger-Power-Plan-(always-on))
+- [Variable Refresh Rate for Windowed Games](Variable-Refresh-Rate-for-Windowed-Games)
+- [Windows Game Mode](Windows-Game-Mode)
+- [Windows Visual Effects (Performance Mode)](Windows-Visual-Effects-(Performance-Mode))
+
+## Performance Profiles
+
+- [How Performance Profiles work](How-Performance-Profiles-work)
+- [0.5 ms Timer Resolution Request](0.5-ms-Timer-Resolution-Request)
+- [Above Normal Process Priority (profile)](Above-Normal-Process-Priority-(profile))
+- [CPU Cores: Performance Cores Only](CPU-Cores-Performance-Cores-Only)
+- [Do Not Disturb While Playing](Do-Not-Disturb-While-Playing)
+- [Enable HDR (profile)](Enable-HDR-(profile))
+- [MMCSS "Games" Task Priority (profile)](MMCSS-Games-Task-Priority-(profile))
+- [System Responsiveness (profile)](System-Responsiveness-(profile))
+- ["Ultimate Plan - TrayTrigger" Power Plan (profile)](Ultimate-Plan-TrayTrigger-Power-Plan-(profile))
+- [Unmute Speakers While Playing](Unmute-Speakers-While-Playing)
+- [Windows Defender Exclusion (profile)](Windows-Defender-Exclusion-(profile))
+- [Windows High-Performance GPU Preference (profile)](Windows-High-Performance-GPU-Preference-(profile))
+
+## Game Scanner
+
+- [How the Game Scanner works](How-the-Game-Scanner-works)
+
+## Tray Menu
+
+- [How the tray menu works](How-the-tray-menu-works)
+
+## Game Scripts
+
+- [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)
+
+## Library & Artwork
+
+- [Filtering the library](Filtering-the-library)
+- [How artwork is found](How-artwork-is-found)
+- [How titles are detected](How-titles-are-detected)
+- [Selecting several games at once](Selecting-several-games-at-once)
+- [The game right-click menu](The-game-right-click-menu)
+- [Where game info comes from](Where-game-info-comes-from)
+
+## Updates
+
+- [The beta channel](The-beta-channel)
+
+## Troubleshooting
+
+- [Reading the log and reporting a problem](Reading-the-log-and-reporting-a-problem)
+
+---
+_Generated from the [`Help/`](https://github.com/stephenh678/TrayTrigger/tree/main/Help) folder by [`tools/Export-Wiki.ps1`](https://github.com/stephenh678/TrayTrigger/blob/main/tools/Export-Wiki.ps1). Edit the source files, not the wiki._

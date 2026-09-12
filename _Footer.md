@@ -1,0 +1,1 @@
+[TrayTrigger](https://github.com/stephenh678/TrayTrigger) | [Download](https://github.com/stephenh678/TrayTrigger/releases/latest) | [Report a bug](https://github.com/stephenh678/TrayTrigger/issues/new/choose) | [Security policy](https://github.com/stephenh678/TrayTrigger/blob/main/SECURITY.md) | Free and open source (MIT)

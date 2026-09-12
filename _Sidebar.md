@@ -1,0 +1,97 @@
+**[Home](Home)**
+
+<details>
+<summary><b>Performance Tweaks</b></summary>
+
+- [How Performance Tweaks work](How-Performance-Tweaks-work)
+- [Auto HDR](Auto-HDR)
+- [Core Isolation / Memory Integrity (HVCI)](Core-Isolation-Memory-Integrity-(HVCI))
+- [Disable Delivery Optimization](Disable-Delivery-Optimization)
+- [Disable Diagnostic Telemetry Sweeps](Disable-Diagnostic-Telemetry-Sweeps)
+- [Disable Fullscreen Optimization Shims](Disable-Fullscreen-Optimization-Shims)
+- [Disable Game Bar Captures and Background Recording](Disable-Game-Bar-Captures-and-Background-Recording)
+- [Disable MMCSS Network Throttling](Disable-MMCSS-Network-Throttling)
+- [Disable Mouse Acceleration](Disable-Mouse-Acceleration)
+- [Disable Multiplane Overlay (MPO)](Disable-Multiplane-Overlay-(MPO))
+- [Disable Nagle's Algorithm](Disable-Nagle's-Algorithm)
+- [Disable Sticky, Filter, and Toggle Keys Shortcuts](Disable-Sticky,-Filter,-and-Toggle-Keys-Shortcuts)
+- [Disable Xbox Game Bar Overlay](Disable-Xbox-Game-Bar-Overlay)
+- [Exclude Drivers from Windows Update](Exclude-Drivers-from-Windows-Update)
+- [Foreground Priority Boost](Foreground-Priority-Boost)
+- [Hardware-Accelerated GPU Scheduling](Hardware-Accelerated-GPU-Scheduling)
+- [Optimizations for Windowed Games](Optimizations-for-Windowed-Games)
+- [System Restore points](System-Restore-points)
+- [System Timer Resolution](System-Timer-Resolution)
+- ["Ultimate Plan - TrayTrigger" Power Plan (always on)](Ultimate-Plan-TrayTrigger-Power-Plan-(always-on))
+- [Variable Refresh Rate for Windowed Games](Variable-Refresh-Rate-for-Windowed-Games)
+- [Windows Game Mode](Windows-Game-Mode)
+- [Windows Visual Effects (Performance Mode)](Windows-Visual-Effects-(Performance-Mode))
+
+</details>
+
+<details>
+<summary><b>Performance Profiles</b></summary>
+
+- [How Performance Profiles work](How-Performance-Profiles-work)
+- [0.5 ms Timer Resolution Request](0.5-ms-Timer-Resolution-Request)
+- [Above Normal Process Priority (profile)](Above-Normal-Process-Priority-(profile))
+- [CPU Cores: Performance Cores Only](CPU-Cores-Performance-Cores-Only)
+- [Do Not Disturb While Playing](Do-Not-Disturb-While-Playing)
+- [Enable HDR (profile)](Enable-HDR-(profile))
+- [MMCSS "Games" Task Priority (profile)](MMCSS-Games-Task-Priority-(profile))
+- [System Responsiveness (profile)](System-Responsiveness-(profile))
+- ["Ultimate Plan - TrayTrigger" Power Plan (profile)](Ultimate-Plan-TrayTrigger-Power-Plan-(profile))
+- [Unmute Speakers While Playing](Unmute-Speakers-While-Playing)
+- [Windows Defender Exclusion (profile)](Windows-Defender-Exclusion-(profile))
+- [Windows High-Performance GPU Preference (profile)](Windows-High-Performance-GPU-Preference-(profile))
+
+</details>
+
+<details>
+<summary><b>Game Scanner</b></summary>
+
+- [How the Game Scanner works](How-the-Game-Scanner-works)
+
+</details>
+
+<details>
+<summary><b>Tray Menu</b></summary>
+
+- [How the tray menu works](How-the-tray-menu-works)
+
+</details>
+
+<details>
+<summary><b>Game Scripts</b></summary>
+
+- [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)
+
+</details>
+
+<details>
+<summary><b>Library & Artwork</b></summary>
+
+- [Filtering the library](Filtering-the-library)
+- [How artwork is found](How-artwork-is-found)
+- [How titles are detected](How-titles-are-detected)
+- [Selecting several games at once](Selecting-several-games-at-once)
+- [The game right-click menu](The-game-right-click-menu)
+- [Where game info comes from](Where-game-info-comes-from)
+
+</details>
+
+<details>
+<summary><b>Updates</b></summary>
+
+- [The beta channel](The-beta-channel)
+
+</details>
+
+<details>
+<summary><b>Troubleshooting</b></summary>
+
+- [Reading the log and reporting a problem](Reading-the-log-and-reporting-a-problem)
+
+</details>
+
+[Download](https://github.com/stephenh678/TrayTrigger/releases/latest) | [Issues](https://github.com/stephenh678/TrayTrigger/issues) | [Discussions](https://github.com/stephenh678/TrayTrigger/discussions)

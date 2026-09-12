@@ -1,0 +1,24 @@
+# Above Normal Process Priority (profile)
+
+## What it changes
+
+Sets the game's own process to the Above Normal CPU scheduling class as soon as it starts.
+
+## Why it helps
+
+- When the game and a background process both want the CPU, the scheduler favours the game. Worst-case frame-time spikes caused by background work get shorter.
+- This is a real Windows scheduling class, the same one Task Manager lets you set by hand, not a registry trick.
+
+## Trade-offs
+
+- Community testing consistently finds Above Normal gives most of the benefit with low risk. Going further to High or Realtime shows little extra gain and can starve audio and input, so TrayTrigger stops at Above Normal.
+- The effect varies by game and is not guaranteed.
+- Applies once TrayTrigger has found the game's process. For Steam games that happens after Steam reports the game running and its process is found under the install folder, so there can be a few seconds at the coarse priority while the game starts.
+
+## Details
+
+- Applied through the process priority class API after the game starts. Nothing to restore: the priority ends with the process.
+- Aggressive tier only.
+
+---
+_Part of **Performance Profiles**. This page is the same text as the app's Learn more button, generated from [`Help/profiles/above_normal_priority.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/profiles/above_normal_priority.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
