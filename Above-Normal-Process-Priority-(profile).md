@@ -1,5 +1,3 @@
-# Above Normal Process Priority (profile)
-
 ## What it changes
 
 Sets the game's own process to the Above Normal CPU scheduling class as soon as it starts.

@@ -1,5 +1,3 @@
-# "Ultimate Plan - TrayTrigger" Power Plan (profile)
-
 ## What it changes
 
 Switches Windows to the "Ultimate Plan - TrayTrigger" power plan when the game launches and back to your previous plan when it exits. The plan keeps the CPU at full clock, disables core parking, and turns off PCIe and USB power saving.

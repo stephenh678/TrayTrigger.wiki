@@ -1,5 +1,3 @@
-# Windows Defender Exclusion (profile)
-
 ## What it changes
 
 Adds the game's exe to Microsoft Defender's real-time scanning exclusions when the game launches, and removes it again when the game exits.

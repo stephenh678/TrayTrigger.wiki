@@ -1,5 +1,3 @@
-# Disable Fullscreen Optimization Shims
-
 ## What it changes
 
 Turns off Windows "Fullscreen optimizations" globally. Games that ask for exclusive fullscreen get true exclusive fullscreen, rather than a borderless window that Windows manages for them.

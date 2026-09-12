@@ -1,5 +1,3 @@
-# CPU Cores: Performance Cores Only
-
 ## What it does
 
 On a hybrid CPU (Intel 12th generation and later, and similar designs with performance and efficiency cores), pins the game process to the performance cores for the length of the session. Set per game in Edit Game; it is independent of the Optimized or Aggressive tier.

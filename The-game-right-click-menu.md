@@ -1,5 +1,3 @@
-# The game right-click menu
-
 Right-clicking a game card opens its menu. Right-clicking one of two or more selected cards opens the batch menu instead - see Selecting several games at once.
 
 ## Layout

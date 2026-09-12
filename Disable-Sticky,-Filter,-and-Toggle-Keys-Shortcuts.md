@@ -1,5 +1,3 @@
-# Disable Sticky, Filter, and Toggle Keys Shortcuts
-
 ## What it changes
 
 Turns off the keyboard shortcuts that switch on three accessibility features: Sticky Keys (tap Shift five times), Filter Keys (hold Right Shift for eight seconds), and Toggle Keys (hold Num Lock for five seconds). The features themselves stay available from Settings, Accessibility, Keyboard.

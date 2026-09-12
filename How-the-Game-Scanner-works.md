@@ -1,5 +1,3 @@
-# How the Game Scanner works
-
 "Scan for Games" looks for installed games it doesn't already know about - from every launcher integration you've enabled, plus any extra Scan Locations you've added - and prompts you to pick which ones to add.
 
 ## Launcher Integrations

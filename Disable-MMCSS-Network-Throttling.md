@@ -1,5 +1,3 @@
-# Disable MMCSS Network Throttling
-
 ## What it changes
 
 Removes the cap the Multimedia Class Scheduler puts on non-multimedia network packet processing while a multimedia task (game audio, video playback) is running.

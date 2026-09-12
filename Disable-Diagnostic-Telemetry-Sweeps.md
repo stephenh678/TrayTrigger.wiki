@@ -1,5 +1,3 @@
-# Disable Diagnostic Telemetry Sweeps
-
 ## What it changes
 
 Sets the Windows diagnostic data policy to its lowest level, which reduces how often background telemetry tasks run.

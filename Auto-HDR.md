@@ -1,5 +1,3 @@
-# Auto HDR
-
 ## What it changes
 
 Turns on Windows 11 Auto HDR, which renders DirectX 11 and 12 games that only output SDR in HDR on an HDR display.

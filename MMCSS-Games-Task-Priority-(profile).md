@@ -1,5 +1,3 @@
-# MMCSS "Games" Task Priority (profile)
-
 ## What it changes
 
 Raises the Multimedia Class Scheduler's built-in "Games" task from its default Medium scheduling category to High while the game runs.

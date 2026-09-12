@@ -1,5 +1,3 @@
-# How Performance Profiles work
-
 A Performance Profile is a set of system changes that apply only while a specific game is running. Assign one per game in Edit Game. When the game launches, the profile is applied; when the game exits, everything is put back exactly as it was.
 
 ## Optimized versus Aggressive

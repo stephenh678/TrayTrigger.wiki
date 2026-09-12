@@ -1,5 +1,3 @@
-# "Ultimate Plan - TrayTrigger" Power Plan (always on)
-
 ## What it changes
 
 Creates a power plan based on the hidden Windows Ultimate Performance scheme, sets minimum and maximum processor state to 100 percent, disables core parking, sets boost mode to Aggressive and cooling policy to Active, and turns off PCI Express link power management and USB selective suspend. Then makes it the active plan, all the time.

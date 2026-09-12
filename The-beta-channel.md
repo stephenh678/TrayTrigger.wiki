@@ -1,5 +1,3 @@
-# The beta channel
-
 TrayTrigger updates itself from GitHub Releases. Stable releases go to everyone. Beta releases are marked as pre-releases on GitHub and are only offered to people who opt in here.
 
 ## What you get

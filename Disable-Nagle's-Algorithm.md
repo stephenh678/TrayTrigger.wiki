@@ -1,5 +1,3 @@
-# Disable Nagle's Algorithm
-
 ## What it changes
 
 Tells the TCP stack to send small packets immediately instead of batching them, and to acknowledge every packet instead of every other one, on every network interface.

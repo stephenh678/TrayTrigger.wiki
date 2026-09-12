@@ -1,5 +1,3 @@
-# System Responsiveness (profile)
-
 ## What it changes
 
 Lowers the share of CPU time Windows reserves for low-priority background work, from the default 20 percent to 10 percent, while the game runs.

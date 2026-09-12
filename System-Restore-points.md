@@ -1,5 +1,3 @@
-# System Restore points
-
 ## What it is
 
 A System Restore point is a Windows snapshot of system files, drivers, and the registry. If a change makes Windows misbehave, you can roll the system back to the snapshot without touching your documents or games.

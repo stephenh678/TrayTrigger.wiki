@@ -1,5 +1,3 @@
-# Hardware-Accelerated GPU Scheduling
-
 ## What it changes
 
 Lets the GPU manage its own command queue instead of the CPU scheduling every batch of work. Windows calls this HAGS.

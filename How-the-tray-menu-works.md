@@ -1,5 +1,3 @@
-# How the tray menu works
-
 Right-clicking the TrayTrigger tray icon opens a menu built fresh from your library each time, using these preferences to decide what shows and in what order. Left-clicking the icon shows or hides the window.
 
 ## Now Playing

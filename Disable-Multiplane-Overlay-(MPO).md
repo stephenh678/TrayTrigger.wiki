@@ -1,5 +1,3 @@
-# Disable Multiplane Overlay (MPO)
-
 ## What it changes
 
 Turns off the Desktop Window Manager multiplane overlay path, where the display controller composes a game window directly instead of the desktop compositor doing it.

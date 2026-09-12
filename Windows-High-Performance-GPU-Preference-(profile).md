@@ -1,5 +1,3 @@
-# Windows High-Performance GPU Preference (profile)
-
 ## What it changes
 
 Registers the game's exe with Windows as "High performance" under Graphics settings for the duration of the session, so it runs on the discrete GPU rather than an integrated one.

@@ -1,5 +1,3 @@
-# Exclude Drivers from Windows Update
-
 ## What it changes
 
 Stops Windows Update from installing device drivers as part of quality updates. Windows still installs security and feature updates; only driver packages are left alone.

@@ -1,5 +1,3 @@
-# Disable Xbox Game Bar Overlay
-
 ## What it changes
 
 Stops the Xbox Game Bar overlay from loading when a game starts, and turns off the Win+G shortcut.

@@ -1,5 +1,3 @@
-# Optimizations for Windowed Games
-
 ## What it changes
 
 Enables Windows' "Optimizations for windowed games". Borderless and windowed DirectX 10 and 11 games are presented through the modern flip model instead of the older blit path.

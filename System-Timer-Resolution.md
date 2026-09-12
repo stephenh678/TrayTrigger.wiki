@@ -1,5 +1,3 @@
-# System Timer Resolution
-
 ## What it changes
 
 Restores the older behaviour where any process asking for a high-resolution system timer raises it for the whole system, instead of only for itself.

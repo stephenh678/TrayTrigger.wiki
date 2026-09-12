@@ -1,5 +1,3 @@
-# Filtering the library
-
 The filter button sits beside the sort box in the library toolbar, under the standard filter icon. It narrows what the list shows without changing anything about your games.
 
 ## How it relates to the tabs and the search box

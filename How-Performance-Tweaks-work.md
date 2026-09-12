@@ -1,5 +1,3 @@
-# How Performance Tweaks work
-
 Every tweak on this page is a documented Windows setting that TrayTrigger reads and, if you choose, changes. Nothing here is a registry cleaner, a driver hack, or a service that runs in the background.
 
 ## What the badges mean

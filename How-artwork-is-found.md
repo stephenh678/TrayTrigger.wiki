@@ -1,5 +1,3 @@
-# How artwork is found
-
 Each game card can show a vertical poster instead of a square icon. TrayTrigger tries several sources in order and keeps the first good result.
 
 ## Sources, in order

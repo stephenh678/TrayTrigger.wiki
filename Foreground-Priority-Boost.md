@@ -1,5 +1,3 @@
-# Foreground Priority Boost
-
 ## What it changes
 
 Sets the Windows scheduler to give the foreground program short, variable time slices with a 3:1 priority boost over background processes. This is the setting behind System Properties, Performance, "Adjust for best performance of: Programs".

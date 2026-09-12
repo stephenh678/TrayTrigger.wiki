@@ -1,5 +1,3 @@
-# Windows Visual Effects (Performance Mode)
-
 ## What it changes
 
 Turns off two desktop effects the Desktop Window Manager pays for on every frame: the minimize and restore window animation, and window drop shadows.

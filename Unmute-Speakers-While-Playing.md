@@ -1,5 +1,3 @@
-# Unmute Speakers While Playing
-
 ## What it does
 
 When a game with this profile starts, TrayTrigger clears the mute flag on your current playback device. If the device was muted, the mute goes back on when the game exits.

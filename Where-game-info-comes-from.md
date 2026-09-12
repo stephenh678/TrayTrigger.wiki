@@ -1,5 +1,3 @@
-# Where game info comes from
-
 The Game Details window (click a game card) shows the developer, publisher, release date, synopsis, genres, play modes and scores for a game. That text can come from one of two sources.
 
 ## Steam

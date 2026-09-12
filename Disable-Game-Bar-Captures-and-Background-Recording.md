@@ -1,5 +1,3 @@
-# Disable Game Bar Captures and Background Recording
-
 ## What it changes
 
 Turns off the Game Bar capture feature as a whole: background recording ("Record what happened"), manual Win+Alt+R recording, and Game Bar screenshots.

@@ -1,5 +1,3 @@
-# Pre-Launch and Post-Exit Scripts
-
 Attach your own script or program to a game and TrayTrigger runs it just before the game starts and again after it exits. Use it for anything TrayTrigger does not do itself: closing Discord, switching audio output, setting an RGB profile, remapping a controller, starting a recorder.
 
 ## Supported file types

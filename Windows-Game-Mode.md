@@ -1,5 +1,3 @@
-# Windows Game Mode
-
 ## What it changes
 
 Enables Windows Game Mode, which Windows turns on automatically when it detects a game running.

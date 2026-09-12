@@ -1,5 +1,3 @@
-# Variable Refresh Rate for Windowed Games
-
 ## What it changes
 
 Lets Windows 11 engage G-SYNC, FreeSync, or Adaptive-Sync for windowed and borderless DirectX 11 games, not only exclusive fullscreen ones.

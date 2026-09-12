@@ -1,5 +1,3 @@
-# Enable HDR (profile)
-
 ## What it changes
 
 Turns on Windows' native "Use HDR" display mode for the duration of the session, then puts every display back to whatever it was set to before the game launched.

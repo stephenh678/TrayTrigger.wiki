@@ -1,5 +1,3 @@
-# Disable Delivery Optimization
-
 ## What it changes
 
 Stops Windows from uploading Windows Update and Store downloads to other PCs, on your network or on the internet.

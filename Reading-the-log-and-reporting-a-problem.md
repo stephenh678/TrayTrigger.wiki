@@ -1,5 +1,3 @@
-# Reading the log and reporting a problem
-
 ## Where the log is
 
 TrayTrigger writes debug.log to its local cache folder under %LocalAppData%\TrayTrigger. Settings › Diagnostics & Storage shows the exact path and has buttons to open, clear, or reveal it. When the log grows large it is archived as debug.old.log and a fresh one starts.

@@ -1,5 +1,3 @@
-# How titles are detected
-
 When you add a game from an exe, a shortcut, or a folder scan, TrayTrigger has to guess its proper name. These settings control that guess.
 
 ## The local guess

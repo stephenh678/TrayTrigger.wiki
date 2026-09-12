@@ -1,5 +1,3 @@
-# Core Isolation / Memory Integrity (HVCI)
-
 ## What it is
 
 Memory Integrity runs kernel-mode code integrity checks inside a hypervisor-protected environment, so a vulnerable or malicious driver cannot inject code into the kernel. It is a real security boundary.

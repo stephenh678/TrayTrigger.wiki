@@ -1,5 +1,3 @@
-# Disable Mouse Acceleration
-
 ## What it changes
 
 Turns off Windows "Enhance pointer precision", so the cursor moves the same distance for the same physical mouse movement regardless of how fast you move it.

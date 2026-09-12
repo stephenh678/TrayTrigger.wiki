@@ -1,5 +1,3 @@
-# Do Not Disturb While Playing
-
 ## What it does
 
 When a game with this profile starts, TrayTrigger turns off Windows toast notifications using the notification centre's own global switch, and puts the switch back to its previous value when the game exits.
