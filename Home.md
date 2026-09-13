@@ -67,6 +67,7 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 ## Library & Artwork
 
 - [Filtering the library](Filtering-the-library)
+- [How a game is launched](How-a-game-is-launched)
 - [How artwork is found](How-artwork-is-found)
 - [How titles are detected](How-titles-are-detected)
 - [Selecting several games at once](Selecting-several-games-at-once)

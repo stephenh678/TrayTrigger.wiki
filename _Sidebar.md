@@ -77,6 +77,7 @@
 <summary><b>Library & Artwork</b></summary>
 
 - [Filtering the library](Filtering-the-library)
+- [How a game is launched](How-a-game-is-launched)
 - [How artwork is found](How-artwork-is-found)
 - [How titles are detected](How-titles-are-detected)
 - [Selecting several games at once](Selecting-several-games-at-once)
