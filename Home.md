@@ -55,6 +55,10 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 
 - [How the tray menu works](How-the-tray-menu-works)
 
+## Tools
+
+- [How Tools work](How-Tools-work)
+
 ## Game Scripts
 
 - [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)

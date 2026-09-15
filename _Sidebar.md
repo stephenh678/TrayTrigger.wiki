@@ -62,6 +62,13 @@
 </details>
 
 <details>
+<summary><b>Tools</b></summary>
+
+- [How Tools work](How-Tools-work)
+
+</details>
+
+<details>
 <summary><b>Game Scripts</b></summary>
 
 - [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)
