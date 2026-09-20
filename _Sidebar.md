@@ -48,6 +48,14 @@
 </details>
 
 <details>
+<summary><b>NVIDIA DLSS</b></summary>
+
+- [NVIDIA DLSS Indicator](NVIDIA-DLSS-Indicator)
+- [NVIDIA DLSS Override](NVIDIA-DLSS-Override)
+
+</details>
+
+<details>
 <summary><b>Game Scanner</b></summary>
 
 - [How the Game Scanner works](How-the-Game-Scanner-works)

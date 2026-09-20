@@ -47,6 +47,11 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 - [Windows Defender Exclusion for Game Files (profile)](Windows-Defender-Exclusion-for-Game-Files-(profile))
 - [Windows High-Performance GPU Preference (profile)](Windows-High-Performance-GPU-Preference-(profile))
 
+## NVIDIA DLSS
+
+- [NVIDIA DLSS Indicator](NVIDIA-DLSS-Indicator)
+- [NVIDIA DLSS Override](NVIDIA-DLSS-Override)
+
 ## Game Scanner
 
 - [How the Game Scanner works](How-the-Game-Scanner-works)
