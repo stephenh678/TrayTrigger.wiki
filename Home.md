@@ -49,7 +49,7 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 
 ## NVIDIA DLSS
 
-- [NVIDIA DLSS Indicator](NVIDIA-DLSS-Indicator)
+- [NVIDIA DLSS Overlays](NVIDIA-DLSS-Overlays)
 - [NVIDIA DLSS Override](NVIDIA-DLSS-Override)
 
 ## Game Scanner
@@ -67,10 +67,10 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 ## Game Scripts
 
 - [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)
-- [Script: Companion Apps](Script-Companion-Apps)
+- [Script: Close Background Apps](Script-Close-Background-Apps)
 - [Script: OBS Replay Buffer](Script-OBS-Replay-Buffer)
-- [Script: Quiet Mode](Script-Quiet-Mode)
 - [Script: Save Backup](Script-Save-Backup)
+- [Script: Start Companion Apps](Script-Start-Companion-Apps)
 - [Script: Wallpaper Engine Pause](Script-Wallpaper-Engine-Pause)
 
 ## Library & Artwork
