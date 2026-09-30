@@ -63,6 +63,7 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 ## Tools
 
 - [How Tools work](How-Tools-work)
+- [Starting tools with your games](Starting-tools-with-your-games)
 
 ## Game Scripts
 

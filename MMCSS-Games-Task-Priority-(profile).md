@@ -16,7 +16,7 @@ Raises the Multimedia Class Scheduler's built-in "Games" task from its default M
 
 ## Details
 
-- Sets Scheduling Category=High under HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games, and restores the previous value on exit.
+- Sets Scheduling Category=High under HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile\Tasks\Games, and restores the previous value on exit. Windows' default, Medium, goes back instead when there wasn't one TrayTrigger could read, when it wasn't a category Windows uses, or when it was already High, left over from an earlier game TrayTrigger didn't get to finish. The value is never removed.
 
 ---
 _Part of **Performance Profiles**. This page is the same text as the app's Learn more button, generated from [`Help/profiles/mmcss_games_priority.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/profiles/mmcss_games_priority.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

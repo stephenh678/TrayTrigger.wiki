@@ -73,6 +73,7 @@
 <summary><b>Tools</b></summary>
 
 - [How Tools work](How-Tools-work)
+- [Starting tools with your games](Starting-tools-with-your-games)
 
 </details>
 
