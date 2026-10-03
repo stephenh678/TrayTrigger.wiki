@@ -15,7 +15,8 @@ The filter button sits beside the sort box in the library toolbar, under the sta
 **Status**
 - Never played / Played at least once - what is still in the backlog.
 - Favorite - the same set as the Favorites tab, available here so you can combine it with the others.
-- Executable missing - everything that needs relocating after a drive letter change or a reinstall.
+- Executable missing - games you added yourself whose file has moved, after a drive letter change or a reinstall.
+- Not installed - launcher games their launcher no longer has.
 - Has a hotkey - what your keyboard shortcuts are currently bound to.
 - Has launch scripts - which games run a pre-launch or post-exit script.
 - Runs as administrator - which games raise a UAC prompt when you start them.
@@ -39,4 +40,4 @@ Clear in the flyout, or Clear filters in that message, removes every tick at onc
 - Settings > Reset to Defaults leaves your filters alone, the same as it leaves the selected tab and sort order alone.
 
 ---
-_Part of **Library & Artwork**. This page is the same text as the app's Learn more button, generated from [`Help/library/filtering.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/library/filtering.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
+_Part of **Library**. This page is the same text as the app's Learn more button, generated from [`Help/library/filtering.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/library/filtering.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

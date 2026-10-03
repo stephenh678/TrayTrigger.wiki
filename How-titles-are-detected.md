@@ -22,4 +22,4 @@ With Automatically categorize on, a newly added game that matched a Steam listin
 Open Edit Game. Type the correct name, or enter the Steam App ID and click Fetch by ID to pull the official title and art. Fetch name from exe re-runs the local guess.
 
 ---
-_Part of **Library & Artwork**. This page is the same text as the app's Learn more button, generated from [`Help/library/titles.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/library/titles.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
+_Part of **Library**. This page is the same text as the app's Learn more button, generated from [`Help/library/titles.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/library/titles.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

@@ -37,7 +37,7 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 - [How Performance Profiles work](How-Performance-Profiles-work)
 - [0.5 ms Timer Resolution Request](0.5-ms-Timer-Resolution-Request)
 - [Above Normal Process Priority (profile)](Above-Normal-Process-Priority-(profile))
-- [CPU Cores: Performance Cores Only](CPU-Cores-Performance-Cores-Only)
+- [CPU Cores](CPU-Cores)
 - [Do Not Disturb While Playing](Do-Not-Disturb-While-Playing)
 - [Enable HDR (profile)](Enable-HDR-(profile))
 - [MMCSS "Games" Task Priority (profile)](MMCSS-Games-Task-Priority-(profile))
@@ -73,23 +73,30 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 - [Script: Save Backup](Script-Save-Backup)
 - [Script: Start Companion Apps](Script-Start-Companion-Apps)
 - [Script: Wallpaper Engine Pause](Script-Wallpaper-Engine-Pause)
+- [Writing your own script](Writing-your-own-script)
 
-## Library & Artwork
+## Library
 
 - [Filtering the library](Filtering-the-library)
 - [How a game is launched](How-a-game-is-launched)
 - [How artwork is found](How-artwork-is-found)
 - [How titles are detected](How-titles-are-detected)
 - [Selecting several games at once](Selecting-several-games-at-once)
+- [Suspend and resume a game](Suspend-and-resume-a-game)
 - [The game right-click menu](The-game-right-click-menu)
 - [Where game info comes from](Where-game-info-comes-from)
 
+## General
+
+- [The window, the tray icon and hotkeys](The-window,-the-tray-icon-and-hotkeys)
+
 ## Updates
 
-- [The beta channel](The-beta-channel)
+- [Updates and the beta channel](Updates-and-the-beta-channel)
 
 ## Troubleshooting
 
+- [Back up and restore TrayTrigger](Back-up-and-restore-TrayTrigger)
 - [Reading the log and reporting a problem](Reading-the-log-and-reporting-a-problem)
 
 ---
