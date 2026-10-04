@@ -82,10 +82,7 @@
 
 - [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts)
 - [Script: Close Background Apps](Script-Close-Background-Apps)
-- [Script: OBS Replay Buffer](Script-OBS-Replay-Buffer)
-- [Script: Save Backup](Script-Save-Backup)
 - [Script: Start Companion Apps](Script-Start-Companion-Apps)
-- [Script: Wallpaper Engine Pause](Script-Wallpaper-Engine-Pause)
 - [Writing your own script](Writing-your-own-script)
 
 </details>
