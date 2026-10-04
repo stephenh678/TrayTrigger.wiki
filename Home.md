@@ -87,6 +87,7 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 ## General
 
 - [The window, the tray icon and hotkeys](The-window,-the-tray-icon-and-hotkeys)
+- [Activity & History](Activity-&-History)
 
 ## Updates
 

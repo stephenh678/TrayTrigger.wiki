@@ -28,9 +28,5 @@ Installing a beta's Setup.exe does not tick the toggle for you. The build still 
 - Turn the toggle off. You keep the beta you have until the next stable release overtakes it, then update as normal. While you are on a beta, later betas keep arriving.
 - To go back to stable immediately, install the current stable release from the GitHub Releases page over the top. Your library and settings are kept.
 
-## The repository field
-
-The repository is where TrayTrigger looks for releases. Leave it at the default unless you are building TrayTrigger yourself from a fork.
-
 ---
 _Part of **Updates**. This page is the same text as the app's Learn more button, generated from [`Help/updates/prerelease.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/updates/prerelease.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
