@@ -98,6 +98,7 @@
 - [How artwork is found](How-artwork-is-found)
 - [How titles are detected](How-titles-are-detected)
 - [Selecting several games at once](Selecting-several-games-at-once)
+- [SteamGridDB and RAWG keys](SteamGridDB-and-RAWG-keys)
 - [Suspend and resume a game](Suspend-and-resume-a-game)
 - [The game right-click menu](The-game-right-click-menu)
 - [Where game info comes from](Where-game-info-comes-from)
