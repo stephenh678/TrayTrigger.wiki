@@ -12,6 +12,7 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 
 - [How Performance Tweaks work](How-Performance-Tweaks-work)
 - [Auto HDR](Auto-HDR)
+- [Browser and chat apps holding video memory](Browser-and-chat-apps-holding-video-memory)
 - [Core Isolation / Memory Integrity (HVCI)](Core-Isolation-Memory-Integrity-(HVCI))
 - [Disable Delivery Optimization](Disable-Delivery-Optimization)
 - [Disable Diagnostic Telemetry Sweeps](Disable-Diagnostic-Telemetry-Sweeps)
@@ -26,14 +27,19 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 - [Exclude Drivers from Windows Update](Exclude-Drivers-from-Windows-Update)
 - [Foreground Priority Boost](Foreground-Priority-Boost)
 - [Hardware-Accelerated GPU Scheduling (HAGS)](Hardware-Accelerated-GPU-Scheduling-(HAGS))
+- [Intel Application Optimization (APO)](Intel-Application-Optimization-(APO))
 - [Keep the DirectX Shader Cache](Keep-the-DirectX-Shader-Cache)
+- [Memory speed: XMP and EXPO](Memory-speed-XMP-and-EXPO)
 - [NVIDIA Shader Cache: Unlimited](NVIDIA-Shader-Cache-Unlimited)
 - [Optimizations for Windowed Games (DirectFlip Model)](Optimizations-for-Windowed-Games-(DirectFlip-Model))
+- [Overlays: keep one](Overlays-keep-one)
+- [Stutter Check](Stutter-Check)
 - [System Restore points](System-Restore-points)
 - [System Timer Resolution](System-Timer-Resolution)
 - ["Ultimate Plan - TrayTrigger" Power Plan (always on)](Ultimate-Plan-TrayTrigger-Power-Plan-(always-on))
 - [Variable Refresh Rate for Windowed Games](Variable-Refresh-Rate-for-Windowed-Games)
 - [Windows Game Mode](Windows-Game-Mode)
+- [Windows Search is indexing](Windows-Search-is-indexing)
 - [Windows Visual Effects (Performance Mode)](Windows-Visual-Effects-(Performance-Mode))
 
 ## Performance Profiles
