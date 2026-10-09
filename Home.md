@@ -6,7 +6,7 @@ Per-game Windows tuning and launch automation for PC gamers. Performance profile
 
 This wiki is the reference for every setting, tweak and profile option in the app. Each page is the same text the app shows when you click **Learn more**, so what you read here is exactly what the app does.
 
-**New in 1.5.0: [Activity & History](Activity-&-History).** A bell at the bottom of the sidebar shows the games you played, every change to a profile or tweak, and anything that didn't go to plan, with a one-click fix for a setting a profile couldn't put back.
+**New in 1.6.0: [Stutter Check](Stutter-Check), [tools that close for your games](Starting-and-closing-tools-with-your-games), and [every launch on the record](Activity-&-History).** Stutter Check runs the checks every "my game stutters" thread tells you to go through, in one click. Edit Tool can close Discord, OneDrive or a browser when a game launches and bring it back after. A game's Played row in Activity & History now says exactly what TrayTrigger did for that launch, and didn't.
 
 ## Performance Tweaks
 
@@ -77,7 +77,7 @@ This wiki is the reference for every setting, tweak and profile option in the ap
 ## Tools
 
 - [How Tools work](How-Tools-work)
-- [Starting tools with your games](Starting-tools-with-your-games)
+- [Starting and closing tools with your games](Starting-and-closing-tools-with-your-games)
 
 ## Game Scripts
 
