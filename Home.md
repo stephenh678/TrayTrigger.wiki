@@ -1,10 +1,20 @@
 # TrayTrigger Wiki
 
-Per-game Windows tuning and launch automation for PC gamers. Performance profiles, your own pre-launch and post-exit scripts, launch arguments, and launchers that close themselves. Everything reverts when the game exits. Steam, GOG, Epic, EA, Ubisoft, Xbox. Lives in your tray.
+An open-source game launcher for Windows. Launch from the tray, and let Windows adapt to the game. Steam, Epic, GOG, EA, Ubisoft, Xbox and Battle.net in one tray menu; each game starts with its own HDR, CPU cores, power plan, DLSS and scripts, and those settings are put back when you quit.
 
 **[Download the latest release](https://github.com/stephenh678/TrayTrigger/releases/latest)** | [README](https://github.com/stephenh678/TrayTrigger#readme) | [FAQ](https://github.com/stephenh678/TrayTrigger#faq) | [Changelog](https://github.com/stephenh678/TrayTrigger/blob/main/CHANGELOG.md) | [Discussions](https://github.com/stephenh678/TrayTrigger/discussions) | [Report a bug](https://github.com/stephenh678/TrayTrigger/issues/new/choose)
 
 This wiki is the reference for every setting, tweak and profile option in the app. Each page is the same text the app shows when you click **Learn more**, so what you read here is exactly what the app does.
+
+## Start here
+
+Follow one launch from start to finish:
+
+- **Launch:** [How a game is launched](How-a-game-is-launched), [How the tray menu works](How-the-tray-menu-works), [How the Game Scanner works](How-the-Game-Scanner-works)
+- **Set up:** [How Performance Profiles work](How-Performance-Profiles-work), [CPU Cores](CPU-Cores), [Enable HDR (profile)](Enable-HDR-(profile)), [NVIDIA DLSS Override](NVIDIA-DLSS-Override), [Pre-Launch and Post-Exit Scripts](Pre-Launch-and-Post-Exit-Scripts), [How Tools work](How-Tools-work)
+- **Play:** [Suspend and resume a game](Suspend-and-resume-a-game), [The window, the tray icon and hotkeys](The-window,-the-tray-icon-and-hotkeys)
+- **Put back:** [Activity & History](Activity-&-History), [Back up and restore TrayTrigger](Back-up-and-restore-TrayTrigger)
+- **Something wrong?** [Stutter Check](Stutter-Check), [Reading the log and reporting a problem](Reading-the-log-and-reporting-a-problem)
 
 **Want something TrayTrigger doesn't do before or after a game?** A pre-launch or post-exit script can: see [Writing your own script](Writing-your-own-script) and the ready-made ones in the [TrayTrigger-Scripts catalogue](https://github.com/stephenh678/TrayTrigger-Scripts).
 
