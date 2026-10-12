@@ -119,6 +119,7 @@
 
 - [The window, the tray icon and hotkeys](The-window,-the-tray-icon-and-hotkeys)
 - [Activity & History](Activity-&-History)
+- [Themes](Themes)
 
 </details>
 
