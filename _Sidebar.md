@@ -4,6 +4,7 @@
 <summary><b>Performance Tweaks</b></summary>
 
 - [How Performance Tweaks work](How-Performance-Tweaks-work)
+- [AMD V-Cache optimizer](AMD-V-Cache-optimizer)
 - [Auto HDR](Auto-HDR)
 - [Browser and chat apps holding video memory](Browser-and-chat-apps-holding-video-memory)
 - [Core Isolation / Memory Integrity (HVCI)](Core-Isolation-Memory-Integrity-(HVCI))
@@ -45,6 +46,7 @@
 - [Above Normal Process Priority (profile)](Above-Normal-Process-Priority-(profile))
 - [CPU Cores](CPU-Cores)
 - [Do Not Disturb While Playing](Do-Not-Disturb-While-Playing)
+- [Enable Auto HDR (profile)](Enable-Auto-HDR-(profile))
 - [Enable HDR (profile)](Enable-HDR-(profile))
 - [Exempt the Game From Power Throttling (profile)](Exempt-the-Game-From-Power-Throttling-(profile))
 - [Frame Cap Just Under Your Refresh Rate (profile)](Frame-Cap-Just-Under-Your-Refresh-Rate-(profile))
