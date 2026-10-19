@@ -23,6 +23,7 @@
 - [Hardware-Accelerated GPU Scheduling (HAGS)](Hardware-Accelerated-GPU-Scheduling-(HAGS))
 - [Intel Application Optimization (APO)](Intel-Application-Optimization-(APO))
 - [Keep the DirectX Shader Cache](Keep-the-DirectX-Shader-Cache)
+- [Memory channels: one stick or two](Memory-channels-one-stick-or-two)
 - [Memory speed: XMP and EXPO](Memory-speed-XMP-and-EXPO)
 - [NVIDIA Shader Cache: Unlimited](NVIDIA-Shader-Cache-Unlimited)
 - [Optimizations for Windowed Games (DirectFlip Model)](Optimizations-for-Windowed-Games-(DirectFlip-Model))
