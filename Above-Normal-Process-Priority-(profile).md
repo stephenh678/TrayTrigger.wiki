@@ -17,6 +17,7 @@ Sets the game's own process to the Above Normal CPU scheduling class as soon as 
 
 - Applied through the process priority class API after the game starts. Nothing to restore: the priority ends with the process.
 - Aggressive tier only.
+- A game running as administrator can't be changed by TrayTrigger unless TrayTrigger runs as administrator too. The game's Played row in Activity & History then says "Above Normal priority couldn't be set (the game may run as administrator)". The power throttling exemption has the same limit.
 
 ---
 _Part of **Performance Profiles**. This page is the same text as the app's Learn more button, generated from [`Help/profiles/above_normal_priority.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/profiles/above_normal_priority.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
