@@ -62,6 +62,7 @@ Follow one launch from start to finish:
 - [0.5 ms Timer Resolution Request](0.5-ms-Timer-Resolution-Request)
 - [Above Normal Process Priority (profile)](Above-Normal-Process-Priority-(profile))
 - [CPU Cores](CPU-Cores)
+- [Display and sound (per game)](Display-and-sound-(per-game))
 - [Do Not Disturb While Playing](Do-Not-Disturb-While-Playing)
 - [Enable Auto HDR (profile)](Enable-Auto-HDR-(profile))
 - [Enable HDR (profile)](Enable-HDR-(profile))
