@@ -19,7 +19,7 @@ With Automatically categorize on, a newly added game that matched a Steam listin
 
 ## Fixing a wrong result
 
-Open Edit Game. Type the correct name, or use Identity & Library > Online match: Change match... picks the right Steam listing, and Enter an App ID takes one from the store page URL (click Fetch by ID). The ticked boxes (Title, Genre, Poster) are what it replaces. Fetch name from exe re-runs the local guess.
+Open Edit Game. Type the correct name, or use Identity & Library > Online Match: Change Match... picks the right Steam listing, and Enter an App ID takes one from the store page URL (click Fetch by ID). The ticked boxes (Title, Genre, Poster) are what it replaces. Fetch name from exe re-runs the local guess.
 
 ---
 _Part of **Library**. This page is the same text as the app's Learn more button, generated from [`Help/library/titles.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/library/titles.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

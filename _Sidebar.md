@@ -89,6 +89,7 @@
 <summary><b>Tools</b></summary>
 
 - [How Tools work](How-Tools-work)
+- [Filtering tools](Filtering-tools)
 - [Starting and closing tools with your games](Starting-and-closing-tools-with-your-games)
 
 </details>

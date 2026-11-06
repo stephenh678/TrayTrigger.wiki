@@ -19,8 +19,8 @@ Sets the NVIDIA driver's shader cache size to Unlimited on the Global profile, t
 ## Details
 
 - Writes setting 0x00AC8497 ("Shader disk cache maximum size") on the driver's Global profile with NVIDIA's settings API, the same database the Control Panel and NVIDIA App use. A game whose own profile sets a different size keeps it.
-- TrayTrigger records what the Global profile had first: a size you chose, NVIDIA's own value, or nothing. Restore Previous puts that back.
-- Restore Previous changes nothing if the size has been changed since, for example in the NVIDIA App. That size is yours now, and TrayTrigger leaves it alone.
+- TrayTrigger records what the Global profile had first: a size you chose, NVIDIA's own value, or nothing. Put Back restores that value.
+- Put Back changes nothing if the size has been changed since, for example in the NVIDIA App. That size is yours now, and TrayTrigger leaves it alone.
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/nv_shader_cache.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/nv_shader_cache.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
