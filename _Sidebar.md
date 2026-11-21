@@ -107,6 +107,7 @@
 <details>
 <summary><b>Library</b></summary>
 
+- [Collections](Collections)
 - [Filtering the library](Filtering-the-library)
 - [How a game is launched](How-a-game-is-launched)
 - [How artwork is found](How-artwork-is-found)
