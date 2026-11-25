@@ -20,7 +20,7 @@ A library with many categories can crowd the category row. In Settings > Library
 
 ## Tools for a collection
 
-Edit Tool has a **Limit to a collection** choice under "When I launch a game". Leave it with no limit, or choose collections, and the tool starts (or closes) only for games in one of them. Put Discord in a "Play with Discord" collection, tell it to start for that collection, and it opens with those games and not the rest. Renaming a collection updates the tools limited to it. Deleting one takes it off those tools too; a tool that was limited only to it goes back to doing nothing with games, rather than widening to every game, and the delete asks first, naming such tools. See Starting and closing tools with your games.
+Edit Tool has a **Limit to a collection** choice under "When I launch a game". Leave it with no limit, or choose collections, and the tool starts (or closes) only for games in one of them. Put Discord in a "Play with Discord" collection, tell it to start for that collection, and it opens with those games and not the rest. Renaming a collection updates the tools limited to it. Deleting one, or taking its last game out of it, takes it off those tools too; a tool that was limited only to it goes back to doing nothing with games, rather than widening to every game, and the delete asks first, naming such tools. See Starting and closing tools with your games.
 
 ---
 _Part of **Library**. This page is the same text as the app's Learn more button, generated from [`Help/library/collections.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/library/collections.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

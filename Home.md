@@ -128,6 +128,7 @@ Follow one launch from start to finish:
 
 ## Troubleshooting
 
+- [A tool fails with "untrusted mount point" (error 448)](A-tool-fails-with-untrusted-mount-point-(error-448))
 - [Back up and restore TrayTrigger](Back-up-and-restore-TrayTrigger)
 - [Reading the log and reporting a problem](Reading-the-log-and-reporting-a-problem)
 
