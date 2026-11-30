@@ -16,7 +16,7 @@ Removes the cap the Multimedia Class Scheduler puts on non-multimedia network pa
 
 ## Details
 
-- Sets NetworkThrottlingIndex=0xFFFFFFFF under HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile. Revert writes the Windows default of 10.
+- Sets NetworkThrottlingIndex=0xFFFFFFFF under HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Multimedia\SystemProfile. Put Back writes the Windows default of 10.
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/net_throttling.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/net_throttling.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

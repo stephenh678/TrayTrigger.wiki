@@ -17,7 +17,7 @@ Turns off the Desktop Window Manager multiplane overlay path, where the display 
 
 ## Details
 
-- Sets OverlayTestMode=5 under HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Dwm. Revert deletes the value, which is the Windows default.
+- Sets OverlayTestMode=5 under HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\Dwm. Put Back deletes the value, which is the Windows default.
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/mpo_disable.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/mpo_disable.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

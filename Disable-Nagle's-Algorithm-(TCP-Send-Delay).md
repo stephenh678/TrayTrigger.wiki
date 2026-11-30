@@ -17,7 +17,7 @@ Tells the TCP stack to send small packets immediately instead of batching them, 
 
 ## Details
 
-- Sets TcpAckFrequency=1 and TCPNoDelay=1 under every interface key below HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces. Revert deletes both values, which is the Windows default.
+- Sets TcpAckFrequency=1 and TCPNoDelay=1 under every interface key below HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\Tcpip\Parameters\Interfaces. Put Back deletes both values, which is the Windows default.
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/nagle_disable.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/nagle_disable.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

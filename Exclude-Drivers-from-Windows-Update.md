@@ -18,7 +18,7 @@ Stops Windows Update from installing device drivers as part of quality updates. 
 ## Details
 
 - Sets ExcludeWUDriversInQualityUpdate=1 under HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\WindowsUpdate.
-- This is the documented group policy "Do not include drivers with Windows Updates". Revert removes the value rather than writing a different policy, so Windows Settings is not left showing "managed by your organization".
+- This is the documented group policy "Do not include drivers with Windows Updates". Put Back removes the value rather than writing a different policy, so Windows Settings is not left showing "managed by your organization".
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/wu_driver_exclude.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/wu_driver_exclude.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._

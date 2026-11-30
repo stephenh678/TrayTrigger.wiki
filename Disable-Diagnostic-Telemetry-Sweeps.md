@@ -16,7 +16,7 @@ Sets the Windows diagnostic data policy to its lowest level, which reduces how o
 ## Details
 
 - Sets AllowTelemetry=0 under HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Microsoft\Windows\DataCollection.
-- Revert removes the policy value entirely, so the Diagnostics page in Windows Settings returns to your own choice instead of being locked to a policy.
+- Put Back removes the policy value entirely, so the Diagnostics page in Windows Settings returns to your own choice instead of being locked to a policy.
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/telemetry_sweeps.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/telemetry_sweeps.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
