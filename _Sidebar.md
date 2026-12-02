@@ -125,6 +125,7 @@
 
 - [The window, the tray icon and hotkeys](The-window,-the-tray-icon-and-hotkeys)
 - [Activity & History](Activity-&-History)
+- [Play Stats](Play-Stats)
 - [Themes](Themes)
 
 </details>
