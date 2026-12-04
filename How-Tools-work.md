@@ -88,5 +88,9 @@ Unticking "Enable Tools" hides the Tools page and the tray submenu, turns off to
 
 > Removing a tool only removes TrayTrigger's shortcut to it. The program itself is never touched.
 
+## If a tool fails to start
+
+A tool that fails with Windows error 448, "untrusted mount point", while it works from a normal command prompt, usually means TrayTrigger was started in a restricted way. About > Help Topics > Troubleshooting has A tool fails with "untrusted mount point" (error 448), with the fix.
+
 ---
 _Part of **Tools**. This page is the same text as the app's Learn more button, generated from [`Help/tools/overview.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tools/overview.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
