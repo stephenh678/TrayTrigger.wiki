@@ -107,6 +107,7 @@
 <details>
 <summary><b>Library</b></summary>
 
+- [Adding games](Adding-games)
 - [Collections](Collections)
 - [Filtering the library](Filtering-the-library)
 - [How a game is launched](How-a-game-is-launched)
@@ -125,7 +126,9 @@
 
 - [The window, the tray icon and hotkeys](The-window,-the-tray-icon-and-hotkeys)
 - [Activity & History](Activity-&-History)
+- [Glossary](Glossary)
 - [Play Stats](Play-Stats)
+- [Smart Search](Smart-Search)
 - [Themes](Themes)
 
 </details>
