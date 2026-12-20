@@ -107,12 +107,14 @@
 <details>
 <summary><b>Library</b></summary>
 
+- [A game's journal](A-game's-journal)
 - [Adding games](Adding-games)
 - [Collections](Collections)
 - [Filtering the library](Filtering-the-library)
 - [How a game is launched](How-a-game-is-launched)
 - [How artwork is found](How-artwork-is-found)
 - [How titles are detected](How-titles-are-detected)
+- [Notes on a game](Notes-on-a-game)
 - [Selecting several games at once](Selecting-several-games-at-once)
 - [SteamGridDB and RAWG keys](SteamGridDB-and-RAWG-keys)
 - [Suspend and resume a game](Suspend-and-resume-a-game)
