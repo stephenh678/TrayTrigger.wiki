@@ -36,13 +36,13 @@ A tweak that changes a setting for the whole PC, rather than only for your Windo
 
 ## Why some tweaks name NVIDIA
 
-Most tweaks are Windows settings and work the same on any PC. A few change NVIDIA's driver settings, which NVIDIA's driver lets an app set for each game: NVIDIA: Prefer Maximum Performance, Resizable BAR, NVIDIA Shader Cache: Unlimited and DLSS Override. TrayTrigger doesn't change AMD or Intel graphics driver settings, so those few are NVIDIA only. For processors, Stutter Check looks at both makers: AMD's V-Cache optimizer and Intel's Application Optimization (APO).
+Most tweaks are Windows settings and work the same on any PC. A few change NVIDIA's driver settings, which NVIDIA's driver lets an app set for each game: NVIDIA: Prefer Maximum Performance, Resizable BAR, NVIDIA Shader Cache: Unlimited and DLSS Override. TrayTrigger doesn't change AMD or Intel graphics driver settings, so those few are NVIDIA only. For processors, the Checks tab looks at both makers: Stutter Check at AMD's V-Cache optimizer, and Gaming Check at Intel's Application Optimization (APO).
 
 ## Permanent tweaks versus Performance Profiles
 
 Everything on this page is permanent until you change it back. Settings that only make sense while a game is running, such as the high-performance power plan, MMCSS game priority, process priority, timer resolution, and Do Not Disturb, live under Performance Profiles instead. Those apply when a game launches and revert when it exits.
 
-> Refresh, at the right of the Performance Tweaks heading, re-reads every setting from Windows and runs Stutter Check again. Use it after changing something outside TrayTrigger, for example in Windows Settings or Game Bar.
+> Refresh, at the right of the Performance Tweaks heading, re-reads every setting from Windows and runs Stutter Check and Gaming Check again. Use it after changing something outside TrayTrigger, for example in Windows Settings or Game Bar.
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/overview.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/overview.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
