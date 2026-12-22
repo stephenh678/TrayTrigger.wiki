@@ -57,7 +57,7 @@ Library opens the window on the library, Fullscreen Mode opens it in Fullscreen 
 
 ## What never shows
 
-Hidden games are left out of every part of the tray menu - Now Playing, Recent, Favorites, and the main list - the same as the library grid. Unhide a game (from its right-click menu, or Edit Game) to bring it back everywhere, tray included.
+Hidden games are left out of the tray menu - Recent, Favorites, the main list and its search box - the same as the library grid. The one exception is Now Playing: a hidden game shows there while it runs, so you can still suspend or close it. Unhide a game (from its right-click menu, or Edit Game) to bring it back everywhere, tray included.
 
 ---
 _Part of **Tray Menu**. This page is the same text as the app's Learn more button, generated from [`Help/traymenu/overview.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/traymenu/overview.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
