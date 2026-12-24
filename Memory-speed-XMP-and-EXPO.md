@@ -12,7 +12,7 @@ The memory is designed and sold to run at that speed. If the PC won't boot after
 
 ## Details
 
-TrayTrigger compares the speed the memory reports it runs at with the speed its modules are rated for, from Windows' hardware information. Hardware Specs shows both under Memory.
+TrayTrigger compares the speed the memory reports it runs at with the speed its modules are rated for, from Windows' hardware information. Hardware Specs shows it under Memory: a tick when the memory runs at its rated speed, or both speeds when it runs below it. Running at the rated speed doesn't prove XMP or EXPO is on, since plain memory (DDR5-4800, for one) reaches its rating without either.
 
 ---
 _Part of **Performance Tweaks**. This page is the same text as the app's Learn more button, generated from [`Help/tweaks/stutter_xmp.md`](https://github.com/stephenh678/TrayTrigger/blob/main/Help/tweaks/stutter_xmp.md). To fix something, edit that file (or open an issue); wiki edits are overwritten on the next sync._
